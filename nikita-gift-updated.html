@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Маленький мир для Никиты ♡</title>
+<style>
+:root{--pink:#f7bfd3;--rose:#c85e8d;--ink:#654456;--cream:#fff9f5;--lilac:#e8dcff}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#fff1f6,#fffaf5 48%,#f6efff);color:var(--ink);font-family:"Trebuchet MS",system-ui,sans-serif}
+button{font:inherit;cursor:pointer;border:0;border-radius:999px;padding:12px 19px;background:#d978a2;color:white;box-shadow:0 5px 0 #bd5f88;transition:.15s}button:active{transform:translateY(3px);box-shadow:0 2px 0 #bd5f88}
+.wrap{max-width:900px;margin:auto;padding:22px}.hero{text-align:center;padding:56px 18px 38px;position:relative;overflow:hidden;background:#ffe4ef;border:3px solid white;border-radius:30px;box-shadow:0 12px 35px #dca9bf55}
+h1{font-size:clamp(2rem,7vw,4rem);line-height:1.08;margin:12px 0;color:#b64f7d}h2{color:#b64f7d;font-size:1.65rem;margin:0 0 12px}.sub{font-size:1.08rem;line-height:1.6;max-width:580px;margin:12px auto 22px}.cat{font-size:3.3rem}.spark{position:absolute;font-size:1.5rem;opacity:.8}.section{margin:28px 0;padding:25px;background:#ffffffd9;border:2px solid white;border-radius:25px;box-shadow:0 8px 24px #d9b8cb35}.muted{color:#987c8b;font-size:.94rem;line-height:1.5}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}.tile{background:#fff3f7;border:1.5px solid #f6d4e2;border-radius:19px;padding:17px;min-height:130px}.tile .emoji{font-size:1.8rem}.tile h3{margin:7px 0;color:#a94f79}.tile p{line-height:1.5;margin:6px 0}.note{background:#fff7dc;border:2px dashed #e8c77d;border-radius:18px;padding:18px;text-align:center}.envelope{background:#f1eaff;border:2px solid #dfd0ff;border-radius:18px;padding:17px;text-align:center}.envelope button{background:#9876c8;box-shadow:0 5px 0 #785aa6}.hidden{display:none}.question{font-size:1.15rem;font-weight:bold;margin:10px 0 15px}.answers{display:flex;flex-wrap:wrap;gap:9px}.answers button{background:#9b83c8;box-shadow:0 5px 0 #7862a4}.progress{height:9px;background:#eee3f1;border-radius:20px;overflow:hidden;margin:12px 0}.bar{height:100%;width:0;background:#d978a2;transition:.3s}.footer{text-align:center;padding:20px;color:#987c8b}.final{background:linear-gradient(135deg,#ffe4ef,#eee6ff);text-align:center}.tiny{font-size:.85rem;color:#987c8b}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<span class="spark" style="top:18px;left:8%">✦</span><span class="spark" style="top:30px;right:10%">♡</span><span class="spark" style="bottom:24px;left:13%">☁</span><span class="spark" style="bottom:20px;right:12%">✧</span>
+<div class="cat">ฅ^•ﻌ•^ฅ</div>
+<h1>Маленький мир<br>для Никиты ♡</h1>
+<p class="sub">Я сделала для тебя маленькое место в интернете. Здесь собраны частички моих чувств, наши моменты и несколько секретов. Устраивайся поудобнее 💗</p>
+<button onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">Войти в наш мир</button>
+<p class="tiny">создано с любовью и одним очень старательным котиком</p>
+</header>
+
+<section class="section" id="memories">
+<h2>♡ Наши маленькие моменты</h2>
+<p class="muted">Иногда самые дорогие воспоминания — это обычные вещи, которые становятся особенными, потому что мы делаем их вместе.</p>
+<div class="grid">
+<div class="tile"><div class="emoji">🎧</div><h3>Твой голос</h3><p>Мне очень нравится твой голос. Он успокаивает меня, заставляет улыбаться и почему-то делает всё вокруг немного спокойнее. Иногда мне даже не нужны особенные слова — мне достаточно просто слышать тебя.</p></div>
+<div class="tile"><div class="emoji">🌙</div><h3>Расстояние, которого будто нет</h3><p>Когда мы смотрим что-нибудь вместе, я чувствую, что ты рядом. Да, между нами интернет, экраны и расстояние, но в такие моменты мне совсем не кажется, что ты далеко.</p></div>
+<div class="tile"><div class="emoji">💬</div><h3>Наши разговоры</h3><p>Я люблю разговаривать с тобой обо всём на свете. Обсуждать всякую ерунду, смеяться с какой-нибудь хуйни, спорить, делиться мыслями. Мне нравится, что с тобой даже обычный разговор становится чем-то приятным.</p></div>
+<div class="tile"><div class="emoji">☺️</div><h3>Твоя улыбка</h3><p>Я просто обожаю твою улыбку. Не знаю, как объяснить, но в ней есть что-то такое, от чего мне самой хочется улыбаться.</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>♡ Причины, почему я тебя люблю</h2>
+<p class="muted">Нажимай на карточки — у каждой есть маленькое признание.</p>
+<div class="grid" id="reasons">
+<div class="tile"><div class="emoji">💗</div><h3>Твоя забота</h3><p class="hidden">Мне важно, что ты стараешься быть рядом и проявляешь внимание.</p><button onclick="reveal(this)">Открыть</button></div>
+<div class="tile"><div class="emoji">☺️</div><h3>Твоя улыбка</h3><p class="hidden">Она умеет сделать мой день немного лучше.</p><button onclick="reveal(this)">Открыть</button></div>
+<div class="tile"><div class="emoji">🌙</div><h3>Наши разговоры</h3><p class="hidden">Мне нравится делиться с тобой мыслями и просто проводить время вместе.</p><button onclick="reveal(this)">Открыть</button></div>
+<div class="tile"><div class="emoji">🐈</div><h3>Ты — это ты</h3><p class="hidden">Не за что-то одно. Мне дорог именно ты, со всеми твоими особенностями.</p><button onclick="reveal(this)">Открыть</button></div>
+</div>
+<p class="tiny">Можешь заменить тексты на свои настоящие причины.</p>
+</section>
+
+<section class="section">
+<h2>♡ Милые записки</h2>
+<div class="grid">
+<div class="envelope"><div class="emoji">💌</div><h3>Открой, когда скучаешь</h3><button onclick="note(this,'Если ты читаешь это, знай: где-то есть человек, который сейчас думает о тебе. И этот человек — я. Обнимаю крепко-крепко.')">Открыть конверт</button></div>
+<div class="envelope"><div class="emoji">🌷</div><h3>Открой, когда грустно</h3><button onclick="note(this,'Тебе не обязательно всегда быть сильным или весёлым. Я хочу, чтобы у тебя было место, где можно просто быть собой.')">Открыть конверт</button></div>
+<div class="envelope"><div class="emoji">⭐</div><h3>Открой просто так</h3><button onclick="note(this,'Это напоминание о том, что ты очень важен для меня. И да, ты мой любимый котик.')">Открыть конверт</button></div>
+</div>
+</section>
+
+<section class="section">
+<h2>♡ Маленький квест</h2>
+<p class="muted">Проверим, насколько хорошо ты знаешь нашу маленькую вселенную. Ответы можно настроить под ваши отношения.</p>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<div id="quiz"><div class="question" id="q">Готов пройти мини-квест?</div><div class="answers" id="answers"><button onclick="startQuiz()">Начать</button></div><p class="tiny" id="feedback"></p></div>
+</section>
+
+<section class="section final" id="surprise">
+<div class="cat">🎁🐱</div><h2>Самое главное — в конце</h2>
+<p class="muted">Тут спрятано послание. Нажми, когда будешь готов.</p>
+<button onclick="document.querySelector('#letter').classList.toggle('hidden')">Открыть мой сюрприз ♡</button>
+<div id="letter" class="hidden note" style="margin-top:18px">
+<h2>Никита, ты мой особенный человек ♡</h2>
+<p>Я не всегда умею правильно выразить словами всё, что чувствую. Поэтому решила собрать для тебя этот маленький мир. Мне так нравится твой голос, твоя улыбка и наши разговоры обо всём на свете. Когда мы смотрим что-нибудь вместе, я чувствую, будто ты рядом, несмотря на расстояние. А когда ты говоришь мне нежности, внутри становится тепло и спокойно. Я бы очень хотела сейчас обнять тебя и быть для тебя самой нежной. Спасибо, что ты есть в моей жизни. Я тебя очень люблю и ценю ♡</p>
+<div style="font-size:2rem">🐱 💗 🐱</div>
+</div>
+</section>
+<div class="footer">сделано специально для Никиты · с любовью ♡</div>
+</div>
+<script>
+function reveal(btn){const p=btn.previousElementSibling;p.classList.toggle('hidden');btn.textContent=p.classList.contains('hidden')?'Открыть':'Скрыть'}
+function note(btn,text){let old=btn.parentElement.querySelector('.note-text');if(old){old.remove();btn.textContent='Открыть конверт';return}let p=document.createElement('p');p.className='note-text';p.textContent=text;btn.parentElement.appendChild(p);btn.textContent='Закрыть'}
+const questions=[
+{q:'Что мне больше всего нравится делать с тобой?',a:['Проводить время вместе','Считать облака','Мыть посуду'],correct:0,why:'Мне нравится наше время вместе — даже самые обычные занятия.'},
+{q:'Что я хотела подарить тебе этим сайтом?',a:['Немного радости и любви','Домашнее задание','Список покупок'],correct:0,why:'Именно так! Это маленький подарок только для тебя.'},
+{q:'Что ждёт тебя в конце квеста?',a:['Сюрприз','Контрольная','Пустая коробка'],correct:0,why:'Беги открывать сюрприз внизу страницы!'}
+];
+let step=0;
+function startQuiz(){step=0;showQuestion()}
+function showQuestion(){document.getElementById('feedback').textContent='';document.getElementById('q').textContent=questions[step].q;document.getElementById('bar').style.width=(step/questions.length*100)+'%';let box=document.getElementById('answers');box.innerHTML='';questions[step].a.forEach((a,i)=>{let b=document.createElement('button');b.textContent=a;b.onclick=()=>answer(i);box.appendChild(b)})}
+function goSurprise(){document.querySelector('#surprise').scrollIntoView({behavior:'smooth'})}\nfunction answer(i){let f=document.getElementById('feedback');if(i===questions[step].correct){f.textContent=questions[step].why;step++;if(step===questions.length){document.getElementById('q').textContent='Ты прошёл квест! Урааа ♡';document.getElementById('answers').innerHTML='<button onclick="goSurprise()">К сюрпризу</button>';document.getElementById('bar').style.width='100%'}else{let b=document.createElement('button');b.textContent='Дальше';b.onclick=showQuestion;document.getElementById('answers').innerHTML='';document.getElementById('answers').appendChild(b)}}else{f.textContent='Не-а, попробуй ещё раз, котик ♡'}}
+</script>
+</body></html>
